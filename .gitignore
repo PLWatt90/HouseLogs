@@ -1,0 +1,11 @@
+bin/
+obj/
+publish/
+.vs/
+*.user
+# Logs and state hold other players' activity: never commit
+*.log
+*.log.*
+*.state.json
+settings.json
+Data/
