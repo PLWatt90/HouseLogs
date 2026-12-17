@@ -56,3 +56,7 @@ Results go to a file because a windowed exe has no console. Each must end in `AL
 - `--uicheck <txt> <png>`: the real tray menu and window against the made-up server, plus a picture.
 - `--once <txt>`: one live check using the settings in the data folder.
 - `--data <folder>` with any of these, or on its own, uses another data folder.
+
+## License
+
+[MIT](LICENSE)
